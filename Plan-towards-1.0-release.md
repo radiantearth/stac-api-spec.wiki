@@ -1,6 +1,6 @@
 ## Philosophy
 
-A key principle of the STAC specification release process is that there are robust implementations of specifications prior to major version releases. Typically, implementations that support a major version spec release only lag by days or a few weeks. The specifications reflect the implementations, rather than the specifications being a blueprint for implementations.
+A key principle of the STAC specification release process is that there are robust implementations of specifications prior to major version releases. Typically, implementations that support a major version spec release only lag by days or a few weeks. The specifications reflect the implementations, rather than the specifications being a blueprint for implementations.  This implies we do numerous beta and rc releases to finely-hone the spec that we know works in the real world, rather than put out something quickly that we hope will work.
 
 ## Release cadence
 
