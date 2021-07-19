@@ -18,7 +18,7 @@ After 1.0.0-beta.3 and its changes to the Filter Extension, there are no major c
 - [1.0.0-beta.4](https://github.com/radiantearth/stac-api-spec/milestone/4)
   - [Browsable APIs](https://github.com/radiantearth/stac-api-spec/issues/159) - this is reflecting existing API behavior and providing best practices
 - 1.0.0
-  - Big 5 implementations (stac-fastapi, stacatto, resto, stac-server, and franklin) pass validation
+  - At least 3 of the top 6 implementations (stac-fastapi, stacatto, resto, stac-server, stac-cmr, and franklin) pass validation
 
 The primary external limitation on an "ideal" 1.0 release is the finalization of the OGC API Features Part 3 CQL specification, as this is used by the Filter Extension. Because the timeline for finalization of Part 3 is uncertain, we will define the Filter Extension such that it is more self-contained (e.g., uses it's own conformance classes), but still references definitions in the Part 3 drafts. We will then expect to better align with Part 3 after it is final, possibly in a STAC API version beyond 1.0.
 
